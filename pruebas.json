@@ -1,0 +1,122 @@
+{
+  "390": {
+    "passed": [
+      "sin desbordamiento",
+      "navegación de todas las secciones",
+      "búsqueda y restablecer",
+      "filtros combinados y orden",
+      "paginación y lista",
+      "lector, enlaces y metadatos",
+      "hash directo y Escape",
+      "guardados y filtro",
+      "comparador",
+      "simulador",
+      "quiz y resultado compartible",
+      "exportación CSV",
+      "compartir, fallbacks, PNG 1080x1350 y 1080x1920",
+      "buscador y paginación de fuentes",
+      "sin JS errors",
+      "sin solicitudes a terceros"
+    ],
+    "failed": [],
+    "js_errors": [],
+    "console_errors": [],
+    "external_requests": []
+  },
+  "1440": {
+    "passed": [
+      "sin desbordamiento",
+      "navegación de todas las secciones",
+      "búsqueda y restablecer",
+      "filtros combinados y orden",
+      "paginación y lista",
+      "lector, enlaces y metadatos",
+      "hash directo y Escape",
+      "guardados y filtro",
+      "comparador",
+      "simulador",
+      "quiz y resultado compartible",
+      "exportación CSV",
+      "compartir, fallbacks, PNG 1080x1350 y 1080x1920",
+      "buscador y paginación de fuentes",
+      "sin JS errors",
+      "sin solicitudes a terceros"
+    ],
+    "failed": [],
+    "js_errors": [],
+    "console_errors": [],
+    "external_requests": []
+  },
+  "768": {
+    "passed": [
+      "sin desbordamiento",
+      "navegación de todas las secciones",
+      "búsqueda y restablecer",
+      "filtros combinados y orden",
+      "paginación y lista",
+      "lector, enlaces y metadatos",
+      "hash directo y Escape",
+      "guardados y filtro",
+      "comparador",
+      "simulador",
+      "quiz y resultado compartible",
+      "exportación CSV",
+      "compartir, fallbacks, PNG 1080x1350 y 1080x1920",
+      "buscador y paginación de fuentes",
+      "sin JS errors",
+      "sin solicitudes a terceros"
+    ],
+    "failed": [],
+    "js_errors": [],
+    "console_errors": [],
+    "external_requests": []
+  },
+  "320": {
+    "passed": [
+      "sin desbordamiento",
+      "navegación de todas las secciones",
+      "búsqueda y restablecer",
+      "filtros combinados y orden",
+      "paginación y lista",
+      "lector, enlaces y metadatos",
+      "hash directo y Escape",
+      "guardados y filtro",
+      "comparador",
+      "simulador",
+      "quiz y resultado compartible",
+      "exportación CSV",
+      "compartir, fallbacks, PNG 1080x1350 y 1080x1920",
+      "buscador y paginación de fuentes",
+      "sin JS errors",
+      "sin solicitudes a terceros"
+    ],
+    "failed": [],
+    "js_errors": [],
+    "console_errors": [],
+    "external_requests": []
+  },
+  "1024": {
+    "passed": [
+      "sin desbordamiento",
+      "navegación de todas las secciones",
+      "búsqueda y restablecer",
+      "filtros combinados y orden",
+      "paginación y lista",
+      "lector, enlaces y metadatos",
+      "hash directo y Escape",
+      "guardados y filtro",
+      "comparador",
+      "simulador",
+      "quiz y resultado compartible",
+      "exportación CSV",
+      "compartir, fallbacks, PNG 1080x1350 y 1080x1920",
+      "buscador y paginación de fuentes",
+      "sin JS errors",
+      "sin solicitudes a terceros"
+    ],
+    "failed": [],
+    "js_errors": [],
+    "console_errors": [],
+    "external_requests": []
+  }
+}
